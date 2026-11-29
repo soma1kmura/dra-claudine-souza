@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://soma1kmura.github.io/dra-claudine-souza/sitemap.xml
